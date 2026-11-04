@@ -37,6 +37,15 @@ Create your character, choose a seed or let the game generate one, and begin on 
 
 **Your first goal is to repair the pod. Where you go after that is up to you.**
 
+## Wiki guides
+
+Start with [Getting Started](Getting-Started) and [Controls](Controls), or use the full [Wiki Index](Wiki-Index).
+
+- **Exploration:** [Galaxy and Space Travel](Galaxy-and-Space-Travel), [Planets and Biomes](Planets-and-Biomes), and [Underground Exploration](Underground-Exploration).
+- **Survival and building:** [Mining and Tool Progression](Mining-and-Tool-Progression), [Crafting and Stations](Crafting-and-Stations), [Building and Housing](Building-and-Housing), and [Farming and Food](Farming-and-Food).
+- **Combat and magic:** [Combat and Weapons](Combat-and-Weapons), [Magic and Skill Tree](Magic-and-Skill-Tree), [Alchemy and Spellcraft](Alchemy-and-Spellcraft), and [Necromancy and Allies](Necromancy-and-Allies).
+- **Technology and co-op:** [Power and Logic](Power-and-Logic) and [Multiplayer](Multiplayer).
+
 ## Development and community
 
 Galaxis on Fire is in active **alpha development**. Gameplay, balance, artwork, and features continue to evolve. The current version is displayed in the game's main menu and window title.
