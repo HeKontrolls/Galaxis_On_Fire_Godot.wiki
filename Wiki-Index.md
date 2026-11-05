@@ -1,4 +1,3 @@
-````markdown
 # Wiki Index
 
 Welcome to the Galaxis on Fire player guide. These pages describe the current Godot alpha. Recipes, balance values, and features can change between builds; check the in-game information and patch notes when comparing versions.
@@ -27,7 +26,9 @@ Welcome to the Galaxis on Fire player guide. These pages describe the current Go
 - [Crafting and Stations](Crafting-and-Stations) — Recipes, workbench storage, and timed furnaces.
 - [Building and Housing](Building-and-Housing) — Structures, doors, ladders, furniture, and shelter.
 - [Farming and Food](Farming-and-Food) — Crops, moisture, growing light, cooking, and healing.
+- [Mining Guardian](Mining-Guardian) - First miniboss, salvage, and the ship survey array.
 - [Combat and Weapons](Combat-and-Weapons) — Melee equipment, bows, crossbows, and arrows.
+- [Armor and Equipment](Armor-and-Equipment) ? Armor sets, accessories, shields, and guard.
 - [Power and Logic](Power-and-Logic) — Generators, electrical networks, sensors, and logic circuits.
 
 ## Study magic
@@ -44,4 +45,3 @@ Welcome to the Galaxis on Fire player guide. These pages describe the current Go
 - [Versions and Patch Notes](Versions-and-Patch-Notes) — Build identities and change history.
 
 [Home](Home) · [Game Repository](https://github.com/HeKontrolls/Galaxis_On_Fire_Godot)
-````
